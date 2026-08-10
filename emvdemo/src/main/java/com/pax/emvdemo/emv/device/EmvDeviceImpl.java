@@ -512,12 +512,7 @@ public class EmvDeviceImpl implements IDevice {
             }
 
             if (apduSend.command != null && apduSend.command.length > 0) {
-                ConvertHelper converter = ConvertHelper.getInstance();
-                if (converter != null) {
-                    sb.append("CMD: ").append(converter.BytestoHex(apduSend.command));
-                } else {
-                    sb.append("CMD: [length:").append(apduSend.command.length).append("]");
-                }
+                sb.append("CMD: ").append(bytesToHex(apduSend.command));
 
                 if (apduSend.command.length >= 4) {
                     byte cla = apduSend.command[0];
@@ -540,12 +535,7 @@ public class EmvDeviceImpl implements IDevice {
             }
 
             if (apduSend.dataIn != null && apduSend.dataIn.length > 0) {
-                ConvertHelper converter = ConvertHelper.getInstance();
-                if (converter != null) {
-                    sb.append(" DATA: ").append(converter.BytestoHex(apduSend.dataIn));
-                } else {
-                    sb.append(" DATA: [length:").append(apduSend.dataIn.length).append("]");
-                }
+                sb.append(" DATA: ").append(bytesToHex(apduSend.dataIn));
             }
 
             LogUtils.d(TAG, sb.toString());
@@ -569,12 +559,7 @@ public class EmvDeviceImpl implements IDevice {
             sb.append("SW: ").append(String.format("%02X%02X", swA, swB));
 
             if (apduResp.getDataOut() != null && apduResp.getDataOut().length > 0) {
-                ConvertHelper converter = ConvertHelper.getInstance();
-                if (converter != null) {
-                    sb.append(" DATA: ").append(converter.BytestoHex(apduResp.getDataOut()));
-                } else {
-                    sb.append(" DATA: [length:").append(apduResp.getDataOut().length).append("]");
-                }
+                sb.append(" DATA: ").append(bytesToHex(apduResp.getDataOut()));
                 sb.append(" (len:").append(apduResp.getDataOut().length).append(")");
             }
 
@@ -582,6 +567,17 @@ public class EmvDeviceImpl implements IDevice {
         } catch (Exception e) {
             LogUtils.w(TAG, "Error logging APDU response: " + e.getMessage());
         }
+    }
+
+    private String bytesToHex(byte[] bytes) {
+        if (bytes == null || bytes.length == 0) {
+            return "";
+        }
+        StringBuilder sb = new StringBuilder();
+        for (byte b : bytes) {
+            sb.append(String.format("%02X", b));
+        }
+        return sb.toString();
     }
 
     @Override
