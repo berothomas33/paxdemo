@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ ===========================================================================================
+  ~ = COPYRIGHT
+  ~          PAX Computer Technology(Shenzhen) CO., LTD PROPRIETARY INFORMATION
+  ~   This software is supplied under the terms of a license agreement or nondisclosure
+  ~   agreement with PAX Computer Technology(Shenzhen) CO., LTD and may not be copied or
+  ~   disclosed except in accordance with the terms in that agreement.
+  ~     Copyright (C) 2021-? PAX Computer Technology(Shenzhen) CO., LTD All rights reserved.
+  ~ Description: // Detail description about the function of this module,
+  ~             // interfaces with the other modules, and dependencies.
+  ~ Revision History:
+  ~ Date                           Author                      Action
+  ~ 2022/02/22                     YeHongbo                    Create
+  ~ ===========================================================================================
+  -->
+
+<com.pax.commonui.keyboard.CustomKeyboardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:focusable="true"
+    android:focusableInTouchMode="true"
+    android:keyBackground="@color/main_background"
+    android:popupLayout="@layout/commonui_activity_null"
+    android:background="@color/main_background"
+    app:keyTextColor="@color/main_text"
+    app:opKeyTextColor="@color/main_text_on_dark"
+    tools:ignore="MissingDefaultResource" />

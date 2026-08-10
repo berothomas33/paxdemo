@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="commonui_sec">s</string>
+    <string name="commonui_image_desc"> </string>
+    <string name="commonui_err_password">Wrong Password!</string>
+    <!-- CustomAlertDialog -->
+    <string name="commonui_dialog_delete">Delete</string>
+    <string name="commonui_dialog_clear">Clear</string>
+    <string name="commonui_dialog_ok">OK</string>
+    <string name="commonui_dialog_cancel">Cancel</string>
+    <string name="commonui_dialog_sms">SMS</string>
+    <string name="commonui_dialog_email">Email</string>
+    <string name="commonui_dialog_enter">Enter</string>
+    <string name="commonui_dialog_print">Print</string>
+
+    <string name="commonui_num_0">0</string>
+    <string name="commonui_num_1">1</string>
+    <string name="commonui_num_2">2</string>
+    <string name="commonui_num_3">3</string>
+    <string name="commonui_num_4">4</string>
+    <string name="commonui_num_5">5</string>
+    <string name="commonui_num_6">6</string>
+    <string name="commonui_num_7">7</string>
+    <string name="commonui_num_8">8</string>
+    <string name="commonui_num_9">9</string>
+    <string name="commonui_num_00">00</string>
+    <string name="commonui_num_000">000</string>
+</resources>

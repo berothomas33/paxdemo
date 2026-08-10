@@ -1,0 +1,35 @@
+<!--
+  ~ ===========================================================================================
+  ~ = COPYRIGHT
+  ~          PAX Computer Technology(Shenzhen) CO., LTD PROPRIETARY INFORMATION
+  ~   This software is supplied under the terms of a license agreement or nondisclosure
+  ~   agreement with PAX Computer Technology(Shenzhen) CO., LTD and may not be copied or
+  ~   disclosed except in accordance with the terms in that agreement.
+  ~     Copyright (C) 2021-? PAX Computer Technology(Shenzhen) CO., LTD All rights reserved.
+  ~ Description: // Detail description about the function of this module,
+  ~             // interfaces with the other modules, and dependencies.
+  ~ Revision History:
+  ~ Date                           Author                      Action
+  ~ 2022/04/13                     YeHongbo                    Create
+  ~ ===========================================================================================
+  -->
+
+<vector android:height="32dp" android:viewportHeight="16"
+    android:viewportWidth="16" android:width="32dp" xmlns:android="http://schemas.android.com/apk/res/android">
+    <group>
+        <path android:fillColor="#E6EEF4" android:fillType="evenOdd"
+            android:pathData="m6.2236,6.1574c1.5856,-1.2722 3.1409,-1.2643 3.7419,-0.7147 -0.0515,0.0047 -0.1023,0.0107 -0.1521,0.0178 -0.0291,0.0041 -0.0582,0.0087 -0.0873,0.0136C9.2657,5.063 8.078,5.6363 6.6043,6.7879 5.0679,7.9883 4.5628,9.0413 4.9774,9.5579c0.4146,0.5166 1.7239,0.2006 3.1974,-1.0554 1.0208,-0.8702 1.5968,-1.7125 1.7166,-2.3197C10.0216,6.1334 10.1435,6.0955 10.2562,6.0691 10.3403,6.8571 9.8105,8.0822 8.5318,9.0816 6.8987,10.3581 5.4013,10.5813 4.7692,9.7727 4.1372,8.9641 4.5591,7.4929 6.2236,6.1574" android:strokeColor="#00000000"/>
+        <path android:fillColor="#E6EEF4" android:fillType="evenOdd"
+            android:pathData="M7.5129,6.8351C9.1834,5.5155 10.8111,5.4411 11.3175,6.1345 11.8239,6.828 11.3428,8.4497 9.7483,9.7549 8.2769,10.9595 6.8529,11.1946 6.1512,10.586c-0.0034,-0.0029 -0.0067,-0.0059 -0.0101,-0.0088 -0.0093,-0.0082 -0.0184,-0.0165 -0.0274,-0.025l-0.0026,-0.0025c-0.0105,-0.01 -0.0208,-0.0202 -0.0309,-0.0305 0.02,-0.0017 0.04,-0.0037 0.06,-0.0058l0,-0c0.0117,-0.0013 0.0235,-0.0026 0.0352,-0.004l0,-0c0.0129,-0.0016 0.0258,-0.0032 0.0387,-0.0049l0,-0c0.0058,-0.0008 0.0117,-0.0016 0.0175,-0.0024l0,-0l0.0035,-0.0005l0,-0l0.0105,-0.0015l0,-0l0.007,-0.001l0,-0l0.0035,-0.0005l0,-0l0.007,-0.0011l0,-0l0.0035,-0.0005l0,-0l0.007,-0.0011l0,-0l0.0035,-0.0005l0,-0l0.0035,-0.0006l0,-0c0.0058,-0.0009 0.0116,-0.0019 0.0174,-0.0028l0,-0l0.0035,-0.0006l0,-0l0.0035,-0.0006 0,0c0.0172,0.0118 0.035,0.0226 0.0534,0.0325l0.0009,0.0005c0.0087,0.0047 0.0176,0.0091 0.0265,0.0134l0.0029,0.0014c0.0083,0.0039 0.0168,0.0076 0.0253,0.0111l0.0049,0.002c0.008,0.0032 0.0161,0.0063 0.0243,0.0092 0.0023,0.0008 0.0047,0.0017 0.007,0.0025 0.0077,0.0026 0.0154,0.0052 0.0233,0.0076 0.0028,0.0008 0.0056,0.0017 0.0084,0.0025l0.0004,0.0001l0,-0c0.6095,0.1774 1.7094,-0.4069 2.8982,-1.4104C11.1126,7.7006 11.5681,6.443 10.956,6.1007 10.4798,5.8345 9.3582,6.2517 7.8611,7.4193 6.7677,8.2721 6.1304,9.1072 6.0334,9.7349c-0.1037,0.0255 -0.2022,0.0428 -0.2949,0.0521C5.6379,8.965 6.2145,7.8608 7.5129,6.8351" android:strokeColor="#00000000"/>
+        <group android:name="circle_group"
+            android:pivotX="8"
+            android:pivotY="8">
+            <path
+                android:pathData="M8,8m-6.8272,0a6.8272,6.8272 0,1 1,13.6545 0a6.8272,6.8272 0,1 1,-13.6545 0"
+                android:strokeColor="#E6EEF4" android:strokeWidth="1"/>
+            <path
+                android:pathData="m8.0081,1.1728c2.9312,-0 5.5353,1.8711 6.4705,4.6491"
+                android:strokeColor="#1976D2" android:strokeLineCap="round" android:strokeWidth="1"/>
+        </group>
+    </group>
+</vector>

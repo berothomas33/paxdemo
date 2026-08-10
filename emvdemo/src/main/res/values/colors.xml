@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ ===========================================================================================
+  ~ = COPYRIGHT
+  ~          PAX Computer Technology(Shenzhen) CO., LTD PROPRIETARY INFORMATION
+  ~   This software is supplied under the terms of a license agreement or nondisclosure
+  ~   agreement with PAX Computer Technology(Shenzhen) CO., LTD and may not be copied or
+  ~   disclosed except in accordance with the terms in that agreement.
+  ~     Copyright (C) 2021-? PAX Computer Technology(Shenzhen) CO., LTD All rights reserved.
+  ~ Description: // Detail description about the function of this module,
+  ~             // interfaces with the other modules, and dependencies.
+  ~ Revision History:
+  ~ Date                           Author                      Action
+  ~ 2022/02/22                     YeHongbo                    Create
+  ~ ===========================================================================================
+  -->
+
+<resources>
+    <color name="main">#1976D2</color>
+    <color name="main_dark">#9F9F9F</color>
+    <color name="main_accent">#FFC107</color>
+    <color name="main_accent_dark">#FFA000</color>
+    <color name="main_background">#FFFFFF</color>
+    <color name="main_button">#E6EEF4</color>
+    <color name="main_button_clicked">#B6CADA</color>
+    <color name="main_button_shadow">#D8E2EA</color>
+    <color name="main_highlight_button">#1976D2</color>
+    <color name="main_highlight_button_clicked">#1162B1</color>
+    <color name="main_highlight_button_shadow">#66224675</color>
+    <color name="main_title">#1976D2</color>
+    <color name="main_text_light">#9C9C9C</color>
+    <color name="main_text">#595959</color>
+    <color name="main_text_on_dark">#FFFFFF</color>
+    <color name="main_text_on_accent">#595959</color>
+    <color name="main_toolbar_content">@color/main_text</color>
+
+    <color name="search_card_icon">#424242</color>
+    <color name="search_card_icon_disabled">#BDBDBD</color>
+    <color name="search_card_icon_bg">#EAEAEA</color>
+
+    <color name="issuer_icon">#424242</color>
+    <color name="issuer_icon_bg">#EAEAEA</color>
+
+    <color name="cvm_icon">#424242</color>
+    <color name="cvm_icon_bg">#EAEAEA</color>
+
+    <color name="chip_selected_text">@color/main_text_on_dark</color>
+    <color name="chip_selected_bg">@color/main_highlight_button</color>
+    <color name="chip_normal_text">@color/chip_selected_bg</color>
+    <color name="chip_normal_bg">@color/main_background</color>
+
+    <color name="common_divider">#DDDDDD</color>
+
+    <color name="error_card_content">#D32F2F</color>
+    <color name="error_card_background">#FDEFF1</color>
+    <color name="error_card_divider">#FFCDD2</color>
+    <color name="error_card_ripple">#FAB3B3</color>
+
+    <color name="green">#59AC5C</color>
+    <color name="red">#DA6D66</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

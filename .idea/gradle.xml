@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="GradleSettings">
+    <option name="linkedExternalProjectsSettings">
+      <GradleProjectSettings>
+        <option name="testRunner" value="CHOOSE_PER_TEST" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="gradleJvm" value="#GRADLE_LOCAL_JAVA_HOME" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$" />
+            <option value="$PROJECT_DIR$/bizentity" />
+            <option value="$PROJECT_DIR$/bizlib" />
+            <option value="$PROJECT_DIR$/commonlib" />
+            <option value="$PROJECT_DIR$/commonui" />
+            <option value="$PROJECT_DIR$/configservice" />
+            <option value="$PROJECT_DIR$/configservice/export" />
+            <option value="$PROJECT_DIR$/configservice/impl" />
+            <option value="$PROJECT_DIR$/emvbase" />
+            <option value="$PROJECT_DIR$/emvdemo" />
+            <option value="$PROJECT_DIR$/emvlib" />
+            <option value="$PROJECT_DIR$/emvlib/base" />
+            <option value="$PROJECT_DIR$/emvlib/dpas" />
+            <option value="$PROJECT_DIR$/emvlib/dpas2" />
+            <option value="$PROJECT_DIR$/emvservice" />
+            <option value="$PROJECT_DIR$/emvservice/emv" />
+            <option value="$PROJECT_DIR$/emvservice/export" />
+            <option value="$PROJECT_DIR$/poslib" />
+            <option value="$PROJECT_DIR$/preflib" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+    </option>
+  </component>
+</project>
