@@ -502,53 +502,86 @@ public class EmvDeviceImpl implements IDevice {
     }
 
     private void logApduCommand(String cardType, ApduSendL2 apduSend) {
-        StringBuilder sb = new StringBuilder();
-        sb.append("[").append(cardType).append(" APDU SEND] ");
+        try {
+            StringBuilder sb = new StringBuilder();
+            sb.append("[").append(cardType).append(" APDU SEND] ");
 
-        if (apduSend.command != null && apduSend.command.length > 0) {
-            sb.append("CMD: ").append(ConvertHelper.getInstance().BytestoHex(apduSend.command));
-
-            if (apduSend.command.length >= 4) {
-                byte cla = apduSend.command[0];
-                byte ins = apduSend.command[1];
-                byte p1 = apduSend.command[2];
-                byte p2 = apduSend.command[3];
-                sb.append(" [CLA:").append(String.format("%02X", cla))
-                  .append(" INS:").append(String.format("%02X", ins))
-                  .append(" P1:").append(String.format("%02X", p1))
-                  .append(" P2:").append(String.format("%02X", p2)).append("]");
+            if (apduSend == null) {
+                LogUtils.d(TAG, sb.append("null APDU").toString());
+                return;
             }
-        }
 
-        if (apduSend.lc > 0) {
-            sb.append(" Lc:").append(apduSend.lc);
-        }
+            if (apduSend.command != null && apduSend.command.length > 0) {
+                ConvertHelper converter = ConvertHelper.getInstance();
+                if (converter != null) {
+                    sb.append("CMD: ").append(converter.BytestoHex(apduSend.command));
+                } else {
+                    sb.append("CMD: [length:").append(apduSend.command.length).append("]");
+                }
 
-        if (apduSend.le > 0) {
-            sb.append(" Le:").append(apduSend.le);
-        }
+                if (apduSend.command.length >= 4) {
+                    byte cla = apduSend.command[0];
+                    byte ins = apduSend.command[1];
+                    byte p1 = apduSend.command[2];
+                    byte p2 = apduSend.command[3];
+                    sb.append(" [CLA:").append(String.format("%02X", cla))
+                      .append(" INS:").append(String.format("%02X", ins))
+                      .append(" P1:").append(String.format("%02X", p1))
+                      .append(" P2:").append(String.format("%02X", p2)).append("]");
+                }
+            }
 
-        if (apduSend.dataIn != null && apduSend.dataIn.length > 0) {
-            sb.append(" DATA: ").append(ConvertHelper.getInstance().BytestoHex(apduSend.dataIn));
-        }
+            if (apduSend.lc > 0) {
+                sb.append(" Lc:").append(apduSend.lc);
+            }
 
-        LogUtils.d(TAG, sb.toString());
+            if (apduSend.le > 0) {
+                sb.append(" Le:").append(apduSend.le);
+            }
+
+            if (apduSend.dataIn != null && apduSend.dataIn.length > 0) {
+                ConvertHelper converter = ConvertHelper.getInstance();
+                if (converter != null) {
+                    sb.append(" DATA: ").append(converter.BytestoHex(apduSend.dataIn));
+                } else {
+                    sb.append(" DATA: [length:").append(apduSend.dataIn.length).append("]");
+                }
+            }
+
+            LogUtils.d(TAG, sb.toString());
+        } catch (Exception e) {
+            LogUtils.w(TAG, "Error logging APDU command: " + e.getMessage());
+        }
     }
 
     private void logApduResponse(String cardType, ApduRespInfo apduResp) {
-        StringBuilder sb = new StringBuilder();
-        sb.append("[").append(cardType).append(" APDU RECV] ");
+        try {
+            StringBuilder sb = new StringBuilder();
+            sb.append("[").append(cardType).append(" APDU RECV] ");
 
-        byte swA = apduResp.getSwA();
-        byte swB = apduResp.getSwB();
-        sb.append("SW: ").append(String.format("%02X%02X", swA, swB));
+            if (apduResp == null) {
+                LogUtils.d(TAG, sb.append("null response").toString());
+                return;
+            }
 
-        if (apduResp.getDataOut() != null && apduResp.getDataOut().length > 0) {
-            sb.append(" DATA: ").append(ConvertHelper.getInstance().BytestoHex(apduResp.getDataOut()));
-            sb.append(" (len:").append(apduResp.getDataOut().length).append(")");
+            byte swA = apduResp.getSwA();
+            byte swB = apduResp.getSwB();
+            sb.append("SW: ").append(String.format("%02X%02X", swA, swB));
+
+            if (apduResp.getDataOut() != null && apduResp.getDataOut().length > 0) {
+                ConvertHelper converter = ConvertHelper.getInstance();
+                if (converter != null) {
+                    sb.append(" DATA: ").append(converter.BytestoHex(apduResp.getDataOut()));
+                } else {
+                    sb.append(" DATA: [length:").append(apduResp.getDataOut().length).append("]");
+                }
+                sb.append(" (len:").append(apduResp.getDataOut().length).append(")");
+            }
+
+            LogUtils.d(TAG, sb.toString());
+        } catch (Exception e) {
+            LogUtils.w(TAG, "Error logging APDU response: " + e.getMessage());
         }
-
-        LogUtils.d(TAG, sb.toString());
     }
 
     @Override
