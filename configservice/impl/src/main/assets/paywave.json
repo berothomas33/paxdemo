@@ -1,12 +1,12 @@
 {
     "aid": [
         {
-            "appName":"VISA CREDIT",
-            "aid":"A0000000031010",
-            "selFlag":0,
-            "version":"008C",
+            "appName": "VSDC",
+            "aid": "A0000000031010",
+            "selFlag": 0,
+            "version": "0002",
             "terminalType": "22",
-            "ttq": "36008000",
+            "ttq": "36804000",
             "crypto17Flag": 1,
             "statusCheckFlag": 0,
             "amountZeroNoAllowed": 1,
@@ -16,49 +16,49 @@
             "interWareFloorLimit": [
                 {
                     "transType": 0,
-                    "transLimit": 1000000,
+                    "transLimit": 1000000000,
                     "transLimitFlag": 1,
-                    "floorLimit": 200,
+                    "floorLimit": 5000,
                     "floorLimitFlag": 1,
-                    "cvmLimit": 30000,
+                    "cvmLimit": 60000,
                     "cvmLimitFlag": 1
                 },
                 {
                     "transType": 1,
-                    "transLimit": 1000000,
+                    "transLimit": 1000000000,
                     "transLimitFlag": 1,
-                    "floorLimit": 200,
+                    "floorLimit": 5000,
                     "floorLimitFlag": 1,
-                    "cvmLimit": 30000,
+                    "cvmLimit": 60000,
                     "cvmLimitFlag": 1
                 },
                 {
                     "transType": 9,
-                    "transLimit": 1000000,
+                    "transLimit": 1000000000,
                     "transLimitFlag": 1,
                     "floorLimit": 0,
                     "floorLimitFlag": 1,
-                    "cvmLimit": 0,
+                    "cvmLimit": 60000,
                     "cvmLimitFlag": 1
                 },
                 {
                     "transType": 32,
-                    "transLimit": 1000000,
+                    "transLimit": 1000000000,
                     "transLimitFlag": 1,
                     "floorLimit": 0,
                     "floorLimitFlag": 1,
-                    "cvmLimit": 0,
-                    "cvmLimitFlag": 1
+                    "cvmLimit": 60000,
+                    "cvmLimitFlag": 0
                 }
             ]
         },
         {
-            "appName":"VISA ELECTRON",
-            "aid":"A0000000032010",
-            "selFlag":0,
-            "version":"008C",
+            "appName": "ELECTRON",
+            "aid": "A0000000032010",
+            "selFlag": 0,
+            "version": "0002",
             "terminalType": "22",
-            "ttq": "36008000",
+            "ttq": "34E04000",
             "crypto17Flag": 1,
             "statusCheckFlag": 0,
             "amountZeroNoAllowed": 1,
@@ -68,49 +68,49 @@
             "interWareFloorLimit": [
                 {
                     "transType": 0,
-                    "transLimit": 1000000,
+                    "transLimit": 1000000000,
                     "transLimitFlag": 1,
-                    "floorLimit": 200,
+                    "floorLimit": 5000,
                     "floorLimitFlag": 1,
-                    "cvmLimit": 30000,
+                    "cvmLimit": 60000,
                     "cvmLimitFlag": 1
                 },
                 {
                     "transType": 1,
-                    "transLimit": 1000000,
+                    "transLimit": 1000000000,
                     "transLimitFlag": 1,
-                    "floorLimit": 200,
+                    "floorLimit": 5000,
                     "floorLimitFlag": 1,
-                    "cvmLimit": 30000,
+                    "cvmLimit": 60000,
                     "cvmLimitFlag": 1
                 },
                 {
                     "transType": 9,
-                    "transLimit": 1000000,
+                    "transLimit": 1000000000,
                     "transLimitFlag": 1,
                     "floorLimit": 0,
                     "floorLimitFlag": 1,
-                    "cvmLimit": 0,
+                    "cvmLimit": 60000,
                     "cvmLimitFlag": 1
                 },
                 {
                     "transType": 32,
-                    "transLimit": 1000000,
+                    "transLimit": 1000000000,
                     "transLimitFlag": 1,
                     "floorLimit": 0,
                     "floorLimitFlag": 1,
-                    "cvmLimit": 0,
-                    "cvmLimitFlag": 1
+                    "cvmLimit": 60000,
+                    "cvmLimitFlag": 0
                 }
             ]
         },
         {
-            "appName": "VISA Interlink",
+            "appName": "INTERLINK",
             "aid": "A0000000033010",
             "selFlag": 0,
-            "version": "008c",
+            "version": "0002",
             "terminalType": "22",
-            "ttq": "36008000",
+            "ttq": "34E04000",
             "crypto17Flag": 1,
             "statusCheckFlag": 0,
             "amountZeroNoAllowed": 1,
@@ -120,39 +120,195 @@
             "interWareFloorLimit": [
                 {
                     "transType": 0,
-                    "transLimit": 1000000,
+                    "transLimit": 1000000000,
                     "transLimitFlag": 1,
-                    "floorLimit": 200,
+                    "floorLimit": 5000,
                     "floorLimitFlag": 1,
-                    "cvmLimit": 30000,
+                    "cvmLimit": 60000,
                     "cvmLimitFlag": 1
                 },
                 {
                     "transType": 1,
-                    "transLimit": 1000000,
+                    "transLimit": 1000000000,
                     "transLimitFlag": 1,
-                    "floorLimit": 200,
+                    "floorLimit": 5000,
                     "floorLimitFlag": 1,
-                    "cvmLimit": 30000,
+                    "cvmLimit": 60000,
                     "cvmLimitFlag": 1
                 },
                 {
                     "transType": 9,
-                    "transLimit": 1000000,
+                    "transLimit": 1000000000,
                     "transLimitFlag": 1,
                     "floorLimit": 0,
                     "floorLimitFlag": 1,
-                    "cvmLimit": 0,
+                    "cvmLimit": 60000,
                     "cvmLimitFlag": 1
                 },
                 {
                     "transType": 32,
-                    "transLimit": 1000000,
+                    "transLimit": 1000000000,
                     "transLimitFlag": 1,
                     "floorLimit": 0,
                     "floorLimitFlag": 1,
-                    "cvmLimit": 0,
+                    "cvmLimit": 60000,
+                    "cvmLimitFlag": 0
+                }
+            ]
+        },
+        {
+            "appName": "VISA40",
+            "aid": "A0000000034010",
+            "selFlag": 0,
+            "version": "0002",
+            "terminalType": "22",
+            "ttq": "34E04000",
+            "crypto17Flag": 1,
+            "statusCheckFlag": 0,
+            "amountZeroNoAllowed": 1,
+            "securityCapability": "C8",
+            "domesticOnly": 0,
+            "enDDAVerNo": 0,
+            "interWareFloorLimit": [
+                {
+                    "transType": 0,
+                    "transLimit": 1000000000,
+                    "transLimitFlag": 1,
+                    "floorLimit": 5000,
+                    "floorLimitFlag": 1,
+                    "cvmLimit": 60000,
                     "cvmLimitFlag": 1
+                },
+                {
+                    "transType": 1,
+                    "transLimit": 1000000000,
+                    "transLimitFlag": 1,
+                    "floorLimit": 5000,
+                    "floorLimitFlag": 1,
+                    "cvmLimit": 60000,
+                    "cvmLimitFlag": 1
+                },
+                {
+                    "transType": 9,
+                    "transLimit": 1000000000,
+                    "transLimitFlag": 1,
+                    "floorLimit": 0,
+                    "floorLimitFlag": 1,
+                    "cvmLimit": 60000,
+                    "cvmLimitFlag": 1
+                },
+                {
+                    "transType": 32,
+                    "transLimit": 1000000000,
+                    "transLimitFlag": 1,
+                    "floorLimit": 0,
+                    "floorLimitFlag": 1,
+                    "cvmLimit": 60000,
+                    "cvmLimitFlag": 0
+                }
+            ]
+        },
+        {
+            "appName": "VISA50",
+            "aid": "A0000000035010",
+            "selFlag": 0,
+            "version": "0002",
+            "terminalType": "22",
+            "ttq": "34E04000",
+            "crypto17Flag": 1,
+            "statusCheckFlag": 0,
+            "amountZeroNoAllowed": 1,
+            "securityCapability": "C8",
+            "domesticOnly": 0,
+            "enDDAVerNo": 0,
+            "interWareFloorLimit": [
+                {
+                    "transType": 0,
+                    "transLimit": 1000000000,
+                    "transLimitFlag": 1,
+                    "floorLimit": 5000,
+                    "floorLimitFlag": 1,
+                    "cvmLimit": 60000,
+                    "cvmLimitFlag": 1
+                },
+                {
+                    "transType": 1,
+                    "transLimit": 1000000000,
+                    "transLimitFlag": 1,
+                    "floorLimit": 5000,
+                    "floorLimitFlag": 1,
+                    "cvmLimit": 60000,
+                    "cvmLimitFlag": 1
+                },
+                {
+                    "transType": 9,
+                    "transLimit": 1000000000,
+                    "transLimitFlag": 1,
+                    "floorLimit": 0,
+                    "floorLimitFlag": 1,
+                    "cvmLimit": 60000,
+                    "cvmLimitFlag": 1
+                },
+                {
+                    "transType": 32,
+                    "transLimit": 1000000000,
+                    "transLimitFlag": 1,
+                    "floorLimit": 0,
+                    "floorLimitFlag": 1,
+                    "cvmLimit": 60000,
+                    "cvmLimitFlag": 0
+                }
+            ]
+        },
+        {
+            "appName": "VISA PLUS",
+            "aid": "A0000000038010",
+            "selFlag": 0,
+            "version": "0002",
+            "terminalType": "22",
+            "ttq": "34E04000",
+            "crypto17Flag": 1,
+            "statusCheckFlag": 0,
+            "amountZeroNoAllowed": 1,
+            "securityCapability": "C8",
+            "domesticOnly": 0,
+            "enDDAVerNo": 0,
+            "interWareFloorLimit": [
+                {
+                    "transType": 0,
+                    "transLimit": 1000000000,
+                    "transLimitFlag": 1,
+                    "floorLimit": 5000,
+                    "floorLimitFlag": 1,
+                    "cvmLimit": 60000,
+                    "cvmLimitFlag": 1
+                },
+                {
+                    "transType": 1,
+                    "transLimit": 1000000000,
+                    "transLimitFlag": 1,
+                    "floorLimit": 5000,
+                    "floorLimitFlag": 1,
+                    "cvmLimit": 60000,
+                    "cvmLimitFlag": 1
+                },
+                {
+                    "transType": 9,
+                    "transLimit": 1000000000,
+                    "transLimitFlag": 1,
+                    "floorLimit": 0,
+                    "floorLimitFlag": 1,
+                    "cvmLimit": 60000,
+                    "cvmLimitFlag": 1
+                },
+                {
+                    "transType": 32,
+                    "transLimit": 1000000000,
+                    "transLimitFlag": 1,
+                    "floorLimit": 0,
+                    "floorLimitFlag": 1,
+                    "cvmLimit": 60000,
+                    "cvmLimitFlag": 0
                 }
             ]
         }
@@ -163,8 +319,8 @@
             "transLimit": 1000000000,
             "transLimitFlag": 0,
             "floorLimit": 5000,
-            "floorLimitFlag": 0,
-            "cvmLimit": 2000,
+            "floorLimitFlag": 1,
+            "cvmLimit": 60000,
             "cvmLimitFlag": 0,
             "crypto17Flag": 1,
             "amountZeroNoAllowed": 1,
@@ -176,8 +332,8 @@
             "transLimit": 1000000000,
             "transLimitFlag": 0,
             "floorLimit": 5000,
-            "floorLimitFlag": 0,
-            "cvmLimit": 2000,
+            "floorLimitFlag": 1,
+            "cvmLimit": 60000,
             "cvmLimitFlag": 0,
             "crypto17Flag": 1,
             "amountZeroNoAllowed": 1,
@@ -187,10 +343,10 @@
         {
             "programId": "000002",
             "transLimit": 1000000000,
-            "transLimitFlag": 1,
+            "transLimitFlag": 0,
             "floorLimit": 5000,
-            "floorLimitFlag": 0,
-            "cvmLimit": 2000,
+            "floorLimitFlag": 1,
+            "cvmLimit": 60000,
             "cvmLimitFlag": 0,
             "crypto17Flag": 1,
             "amountZeroNoAllowed": 1,
