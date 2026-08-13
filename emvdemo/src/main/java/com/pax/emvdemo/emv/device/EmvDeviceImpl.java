@@ -441,8 +441,12 @@ public class EmvDeviceImpl implements IDevice {
         send.setLc(apduSend.lc);
         send.setLe(apduSend.le);
 
+        logApduCommand("PICC", apduSend);
+
         try {
             ApduRespInfo resp = picc.isoCommandByApdu(iccSlot, send);
+
+            logApduResponse("PICC", resp);
 
             System.arraycopy(resp.getDataOut(), 0, apduRecv.dataOut, 0, resp.getDataOut().length);
             apduRecv.lenOut = (short) resp.getDataOut().length;
@@ -451,7 +455,7 @@ public class EmvDeviceImpl implements IDevice {
 
             return DeviceRetCode.DEVICE_PICC_OK;
         } catch (PiccDevException e) {
-            LogUtils.w(TAG, e);
+            LogUtils.w(TAG, "PICC APDU Error: " + e.getMessage());
             int ret1 = e.getErrCode();
             short ret2;
             if (ret1 == RET_RF_ERR_USER_CANCEL) {//test case 3B02-9001 for paypass 3.0.1 by zhoujie   // ?
@@ -477,13 +481,17 @@ public class EmvDeviceImpl implements IDevice {
         send.setLc(apduSend.lc);
         send.setLe(apduSend.le);
 
+        logApduCommand("ICC", apduSend);
+
         ApduRespInfo resp;
         try {
             resp = icc.isoCommandByApdu(this.iccSlot, send);
         } catch (IccDevException e) {
-            LogUtils.w(TAG, e);
+            LogUtils.w(TAG, "ICC APDU Error: " + e.getMessage());
             return DeviceRetCode.DEVICE_PICC_OTHER_ERR;
         }
+
+        logApduResponse("ICC", resp);
 
         System.arraycopy(resp.getDataOut(), 0, apduRecv.dataOut, 0, resp.getDataOut().length);
         apduRecv.lenOut = (short) resp.getDataOut().length;
@@ -491,6 +499,85 @@ public class EmvDeviceImpl implements IDevice {
         apduRecv.swb = resp.getSwB();
 
         return DeviceRetCode.DEVICE_PICC_OK;
+    }
+
+    private void logApduCommand(String cardType, ApduSendL2 apduSend) {
+        try {
+            StringBuilder sb = new StringBuilder();
+            sb.append("[").append(cardType).append(" APDU SEND] ");
+
+            if (apduSend == null) {
+                LogUtils.d(TAG, sb.append("null APDU").toString());
+                return;
+            }
+
+            if (apduSend.command != null && apduSend.command.length > 0) {
+                sb.append("CMD: ").append(bytesToHex(apduSend.command));
+
+                if (apduSend.command.length >= 4) {
+                    byte cla = apduSend.command[0];
+                    byte ins = apduSend.command[1];
+                    byte p1 = apduSend.command[2];
+                    byte p2 = apduSend.command[3];
+                    sb.append(" [CLA:").append(String.format("%02X", cla))
+                      .append(" INS:").append(String.format("%02X", ins))
+                      .append(" P1:").append(String.format("%02X", p1))
+                      .append(" P2:").append(String.format("%02X", p2)).append("]");
+                }
+            }
+
+            if (apduSend.lc > 0) {
+                sb.append(" Lc:").append(apduSend.lc);
+            }
+
+            if (apduSend.le > 0) {
+                sb.append(" Le:").append(apduSend.le);
+            }
+
+            if (apduSend.dataIn != null && apduSend.dataIn.length > 0) {
+                sb.append(" DATA: ").append(bytesToHex(apduSend.dataIn));
+            }
+
+            LogUtils.d(TAG, sb.toString());
+        } catch (Exception e) {
+            LogUtils.w(TAG, "Error logging APDU command: " + e.getMessage());
+        }
+    }
+
+    private void logApduResponse(String cardType, ApduRespInfo apduResp) {
+        try {
+            StringBuilder sb = new StringBuilder();
+            sb.append("[").append(cardType).append(" APDU RECV] ");
+
+            if (apduResp == null) {
+                LogUtils.d(TAG, sb.append("null response").toString());
+                return;
+            }
+
+            byte swA = apduResp.getSwA();
+            byte swB = apduResp.getSwB();
+            sb.append("SW: ").append(String.format("%02X%02X", swA, swB));
+
+            if (apduResp.getDataOut() != null && apduResp.getDataOut().length > 0) {
+                sb.append(" DATA: ").append(bytesToHex(apduResp.getDataOut()));
+                sb.append(" (len:").append(apduResp.getDataOut().length).append(")");
+            }
+
+            LogUtils.d(TAG, sb.toString());
+        } catch (Exception e) {
+            LogUtils.w(TAG, "Error logging APDU response: " + e.getMessage());
+        }
+    }
+
+    private String bytesToHex(byte[] bytes) {
+        if (bytes == null || bytes.length == 0) {
+            return "";
+        }
+        StringBuilder sb = new StringBuilder();
+        for (byte b : bytes) {
+            sb.append(String.format("%02X", b));
+        }
+        return sb.toString();
     }
 
     @Override

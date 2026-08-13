@@ -217,7 +217,7 @@ public class ClssPayWaveProcess extends ClssKernelProcess<PayWaveParam> {
 
         if (clssStatusListener != null) {
             clssStatusListener.onReadCardOk();
-            clssStatusListener.onRemoveCard();
+         //   clssStatusListener.onRemoveCard();
         }
 
         if (ret == RetCode.CLSS_REFER_CONSUMER_DEVICE
@@ -338,6 +338,9 @@ public class ClssPayWaveProcess extends ClssKernelProcess<PayWaveParam> {
                 // Now the contactless kernel does not support Offline PIN temporarily, so this CVM
                 // mode is equivalent to No CVM.
                 result.setCvmResult(CvmResultEnum.CVM_OFFLINE_PIN);
+                break;
+            case CvmType.RD_CVM_CONSUMER_DEVICE:
+                result.setCvmResult(CvmResultEnum.CVM_CONSUMER_DEVICE);
                 break;
             default:
                 LogUtils.e(TAG, "cvmType Unkonwn = " + cvmType);

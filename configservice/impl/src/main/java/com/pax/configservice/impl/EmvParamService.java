@@ -1014,8 +1014,20 @@ public class EmvParamService implements IEmvParamService {
         IAcquirerIssuerService acquirerIssuerService = Router.getService(IAcquirerIssuerService.class,
                 ConfigServiceConstant.CONFIGSERVICE_ACQ_ISSUER);
 
-        CurrencyConverter.setDefCurrency(configParamService.getString(ConfigKeyConstant.EDC_CURRENCY_LIST));
+        String savedCurrency = configParamService.getString(ConfigKeyConstant.EDC_CURRENCY_LIST);
+        LogUtils.d(TAG, "EDC_CURRENCY_LIST from config: " + savedCurrency);
+
+        if (savedCurrency == null || savedCurrency.isEmpty()) {
+            savedCurrency = "Arabic (Egypt)";
+            LogUtils.d(TAG, "Currency was empty, setting to default: " + savedCurrency);
+        }
+
+        CurrencyConverter.setDefCurrency(savedCurrency);
+        LogUtils.d(TAG, "After setDefCurrency, locale is: " + CurrencyConverter.getDefCurrency());
+
         Currency current = Currency.getInstance(CurrencyConverter.getDefCurrency());
+        LogUtils.d(TAG, "Currency Code: " + current.getCurrencyCode());
+        LogUtils.d(TAG, "Currency Numeric Code: " + current.getNumericCode());
         String currency = String.valueOf(
                 CountryCode.getByCode(CurrencyConverter.getDefCurrency().getCountry()).getCurrencyNumeric());
         String country = String.valueOf(
