@@ -339,6 +339,9 @@ public class ClssPayWaveProcess extends ClssKernelProcess<PayWaveParam> {
                 // mode is equivalent to No CVM.
                 result.setCvmResult(CvmResultEnum.CVM_OFFLINE_PIN);
                 break;
+            case CvmType.RD_CVM_CONSUMER_DEVICE:
+                result.setCvmResult(CvmResultEnum.CVM_CONSUMER_DEVICE);
+                break;
             default:
                 LogUtils.e(TAG, "cvmType Unkonwn = " + cvmType);
                 result.setResultCode(RetCode.CLSS_PARAM_ERR);
