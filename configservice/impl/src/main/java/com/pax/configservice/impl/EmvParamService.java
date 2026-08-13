@@ -1016,7 +1016,7 @@ public class EmvParamService implements IEmvParamService {
 
         String savedCurrency = configParamService.getString(ConfigKeyConstant.EDC_CURRENCY_LIST);
         if (savedCurrency == null || savedCurrency.isEmpty()) {
-            savedCurrency = "Egypt";
+            savedCurrency = "Arabic (Egypt)";
         }
         CurrencyConverter.setDefCurrency(savedCurrency);
         Currency current = Currency.getInstance(CurrencyConverter.getDefCurrency());
