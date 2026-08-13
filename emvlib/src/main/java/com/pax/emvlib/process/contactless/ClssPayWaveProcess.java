@@ -217,7 +217,7 @@ public class ClssPayWaveProcess extends ClssKernelProcess<PayWaveParam> {
 
         if (clssStatusListener != null) {
             clssStatusListener.onReadCardOk();
-            clssStatusListener.onRemoveCard();
+         //   clssStatusListener.onRemoveCard();
         }
 
         if (ret == RetCode.CLSS_REFER_CONSUMER_DEVICE

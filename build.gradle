@@ -27,8 +27,8 @@ buildscript {
         mavenCentral()
     }
     dependencies {
-        classpath 'com.android.tools.build:gradle:7.0.4'
-        classpath 'org.greenrobot:greendao-gradle-plugin:3.3.0' // add plugin
+        classpath "com.android.tools.build:gradle:7.4.2"
+        classpath 'org.greenrobot:greendao-gradle-plugin:3.3.1'
         classpath 'org.apache.commons:commons-configuration2:2.4'
         classpath "io.github.meituan-dianping:plugin:1.2.1"
     }
@@ -74,6 +74,7 @@ buildscript {
 
         // for debug
         leakcanary = '2.4'
+        agp_version = '7.4.2'
     }
 }
 
